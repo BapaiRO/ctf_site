@@ -1,198 +1,1279 @@
+
 <!DOCTYPE html>
 <html lang="ro">
+
 <head>
-<meta charset="utf-8">
-<title>Colegiul Tehnic Forestier Piatra Neamț</title>
-<meta name="claude:search" content="Site modern de prezentare pentru un colegiu tehnic forestier din Piatra Neamț: despre școală, domenii de pregătire, admitere, noutăți și contact. Design curat cu verde de pădure și accente lime, carduri rotunjite și bară de navigare plutitoare.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<style>
-:root{--bg:#f3f6f1;--sf:#fff;--ink:#0e1f16;--mut:#5b6b61;--line:#e0e8dc;--deep:#0b2e20;--deep2:#14543a;--lime:#c6f36b;--acc:#1b7a4c;--ph:#fff0b8;--bar:#071a12;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08110c;--sf:#111d16;--ink:#e8f0e5;--mut:#9fb0a5;--line:#1f2f25;--acc:#7fd69f;--ph:#4a3f12;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#08110c;--sf:#111d16;--ink:#e8f0e5;--mut:#9fb0a5;--line:#1f2f25;--acc:#7fd69f;--ph:#4a3f12;color-scheme:dark}
-*{box-sizing:border-box}
-html{background:var(--bar);scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bar)}
-h1,h2,h3{margin:0 0 .4em;line-height:1.08;letter-spacing:-.025em;font-weight:800}
-p{margin:0 0 1em}
-.w{max-width:1120px;margin:0 auto;padding:0 20px}
-.navw{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:50;height:0}
-.nav{max-width:1080px;margin:10px auto 0;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 14px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.22);color:#fff;width:calc(100% - 24px)}
-.nav.s{background:rgba(11,46,32,.88)}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none;font-weight:700;font-size:.95rem;line-height:1.1}
-.logo svg{width:34px;height:34px}.logo small{display:block;font-weight:500;opacity:.7;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
-.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.links a{padding:8px 14px;border-radius:999px;text-decoration:none;font-size:.9rem;font-weight:500;white-space:nowrap}
-.links a:hover{background:rgba(255,255,255,.16)}
-.pill{padding:10px 18px;border-radius:999px;background:var(--lime);color:#0b2e20;font-weight:700;font-size:.9rem;text-decoration:none;flex:none}
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 500px at 85% -10%,#2f9e63 0,transparent 60%),radial-gradient(700px 500px at 0% 100%,#1b7a4c 0,transparent 55%),var(--deep);border-radius:0 0 44px 44px;min-height:92vh;display:flex;align-items:center}
-.hero .w{position:relative;z-index:2;padding-top:130px;padding-bottom:120px}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);font-size:.82rem;font-weight:600}
-.tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(198,243,107,.25)}
-.hero h1{font-size:clamp(2.6rem,8vw,6rem);margin:.35em 0 .25em;max-width:11em}
-.hero h1 em{font-style:normal;color:var(--lime)}
-.hero p.l{font-size:clamp(1.05rem,2vw,1.3rem);max-width:33em;color:#cfe3d6}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 34px}
-.btn{padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.a{background:var(--lime);color:#0b2e20}.btn.g{border:1.5px solid rgba(255,255,255,.4);color:#fff}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);font-size:.85rem}
-.topo{position:absolute;inset:0;width:100%;height:100%;z-index:1;opacity:.16}
-.pines{position:absolute;left:0;bottom:0;width:100%;height:110px;z-index:1;opacity:.28}
-section{padding:96px 0}
-.ey{display:inline-block;color:var(--acc);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-h2{font-size:clamp(2rem,5vw,3.2rem)}
-.lead{color:var(--mut);max-width:38em;font-size:1.08rem}
-.bento{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin-top:36px}
-.bx{border-radius:28px;padding:30px;background:var(--sf);border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
-.bx:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(11,46,32,.35)}
-.bx h3{font-size:1.35rem}.bx p{color:var(--mut);margin:0}
-.b1{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
-.b1 h3{font-size:clamp(1.6rem,3vw,2.3rem)}
-.b2{grid-column:span 2;background:linear-gradient(135deg,var(--deep2),var(--deep));color:#fff;border:0}.b2 p{color:#cfe3d6}
-.b3{background:var(--lime);border:0;color:#0b2e20}.b3 p{color:#27502f}
-.big{font-size:2rem;display:block;margin-bottom:14px}
-.dom{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:36px}
-.dc{position:relative;overflow:hidden;border-radius:28px;padding:30px;min-height:290px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;transition:transform .25s}
-.dc:hover{transform:translateY(-5px)}
-.dc:nth-child(1){background:linear-gradient(160deg,#2f9e63,#0b2e20)}
-.dc:nth-child(2){background:linear-gradient(160deg,#b9852f,#3a2a10)}
-.dc:nth-child(3){background:linear-gradient(160deg,#2a7f93,#0b2e30)}
-.dc b{position:absolute;top:14px;right:22px;font-size:5.5rem;font-weight:800;opacity:.2;line-height:1}
-.dc h3{font-size:1.5rem}.dc p{margin:0;color:rgba(255,255,255,.85);font-size:.95rem}
-.panel{border-radius:36px;background:var(--sf);border:1px solid var(--line);padding:clamp(24px,5vw,56px);display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.steps li{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;border-radius:20px;background:var(--bg)}
-.steps li span{flex:none;width:38px;height:38px;border-radius:12px;background:var(--deep);color:var(--lime);display:grid;place-items:center;font-weight:800}
-.news{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:36px}
-.nc{border-radius:28px;overflow:hidden;background:var(--sf);border:1px solid var(--line);transition:transform .25s}
-.nc:hover{transform:translateY(-4px)}
-.nc div.i{height:140px;display:grid;place-items:center;font-size:3rem;background:linear-gradient(135deg,#d9efc9,#9fd5b0)}
-.nc:nth-child(2) div.i{background:linear-gradient(135deg,#f4e3b5,#e2b868)}.nc:nth-child(3) div.i{background:linear-gradient(135deg,#c8e6ee,#8fc3d2)}
-.nc div.t{padding:22px 24px 26px}.nc h3{font-size:1.15rem}.nc p{color:var(--mut);margin:0;font-size:.95rem}
-.nc time{font-size:.78rem;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.08em}
-.ph{background:var(--ph);border-radius:6px;padding:1px 7px;font-size:.92em}
-.ct{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:36px}
-dl{margin:0;display:grid;grid-template-columns:90px 1fr;gap:14px 12px}dt{font-weight:700;color:var(--acc)}dd{margin:0}
-.dark{background:var(--deep);color:#fff;border:0}.dark p{color:#cfe3d6}
-footer{background:var(--bar);color:#9fb8a8;font-size:.88rem;padding:30px 0;margin-top:20px}
-footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.js .rv.on{opacity:1;transform:none}
-@media (max-width:820px){.bento{grid-template-columns:1fr 1fr}.b1,.b2{grid-column:span 2}.b1{grid-row:auto}.links{display:none}.pill{margin-left:auto}section{padding:70px 0}}
-@media (max-width:480px){.bento{grid-template-columns:1fr}.b1,.b2{grid-column:auto}.logo small{display:none}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
-.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--lime);z-index:70}
-.rays{position:absolute;top:-45%;right:-25%;width:90%;aspect-ratio:1;z-index:1;pointer-events:none;filter:blur(12px);background:conic-gradient(from 200deg,transparent 0 10%,rgba(198,243,107,.13) 14%,transparent 18% 30%,rgba(198,243,107,.1) 34%,transparent 38% 55%,rgba(198,243,107,.13) 60%,transparent 66%);animation:spin 70s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.glow{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(520px circle at var(--hx,70%) var(--hy,30%),rgba(198,243,107,.16),transparent 60%)}
-#fx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
-.pl{position:absolute;left:-5%;width:110%;bottom:0;z-index:1;will-change:transform}
-.wd{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em 0 .14em;margin:-.08em 0 -.14em}
-.hero h1 .wd>*{display:inline-block;transform:translateY(115%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s + .15s)}
-@keyframes up{to{transform:none}}
-.mqw{overflow-x:clip;position:relative;z-index:5;margin-top:-38px;padding:26px 0 8px}
-.mq{width:104%;margin-left:-2%;transform:rotate(-1.3deg);background:var(--lime);color:#0b2e20;padding:16px 0;font-weight:800;font-size:clamp(1.2rem,3vw,2rem);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;box-shadow:0 14px 40px -18px rgba(0,0,0,.5)}
-.mq div{display:inline-block;animation:mq 30s linear infinite}
-@keyframes mq{to{transform:translateX(-50%)}}
-.bx{position:relative;overflow:hidden}
-.bx::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(198,243,107,.25),transparent 60%)}
-.bx:hover::before{opacity:1}
-.tg,.mb{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:1rem;display:grid;place-items:center}
-.mb{display:none}
-.menu{position:fixed;inset:0;z-index:45;background:var(--deep);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:0 32px;transform:translateY(-100%);transition:transform .55s cubic-bezier(.7,0,.2,1)}
-.menu.o{transform:none}
-.menu a{color:#fff;font-size:clamp(2.2rem,11vw,3.4rem);font-weight:800;text-decoration:none;letter-spacing:-.03em}
-.menu a:hover{color:var(--lime)}
-@media (max-width:820px){.pill{display:none}.tg{margin-left:auto}.mb{display:grid}}
-@media (max-width:480px){.logo{font-size:.82rem}}
-@media (prefers-reduced-motion:reduce){.hero h1 .wd>*{transform:none;animation:none}.rays,.mq div{animation:none}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Colegiul Tehnic Forestier Piatra Neamț</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+    <style>
+
+        /* =========================
+           1. GENERAL SETTINGS
+        ========================= */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Plus Jakarta Sans", Arial, sans-serif;
+            background-color: #f3f6f1;
+            color: #0e1f16;
+            line-height: 1.6;
+        }
+
+        /* Main colors */
+
+        :root {
+            --green: #0b2e20;
+            --light-green: #c6f36b;
+            --accent: #1b7a4c;
+            --background: #f3f6f1;
+            --white: #ffffff;
+            --text: #0e1f16;
+            --gray: #5b6b61;
+        }
+
+        /* Reusable container */
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           2. NAVIGATION BAR
+        ========================= */
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 15px 25px;
+
+            background-color: var(--green);
+            color: white;
+
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        /* School logo and name */
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+
+            background-color: var(--light-green);
+            color: var(--green);
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 22px;
+        }
+
+        .logo small {
+            display: block;
+            font-size: 11px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        /* Navigation links */
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: var(--light-green);
+        }
+
+        /* Navigation buttons */
+
+        .nav-buttons {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .theme-button,
+        .menu-button {
+            border: 1px solid white;
+            background: transparent;
+            color: white;
+
+            padding: 9px 12px;
+            border-radius: 50%;
+
+            cursor: pointer;
+            font-size: 17px;
+        }
+
+        .menu-button {
+            display: none;
+        }
+
+
+        /* =========================
+           3. HERO SECTION
+        ========================= */
+
+        .hero {
+            min-height: 600px;
+
+            display: flex;
+            align-items: center;
+
+            background:
+                radial-gradient(circle at top right, #2f9e63, transparent 45%),
+                linear-gradient(135deg, #0b2e20, #14543a);
+
+            color: white;
+
+            padding: 100px 0;
+            border-radius: 0 0 40px 40px;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero-label {
+            display: inline-block;
+
+            padding: 8px 15px;
+
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 30px;
+
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--light-green);
+        }
+
+        .hero p {
+            color: #cfe3d6;
+            font-size: 18px;
+            max-width: 600px;
+        }
+
+        /* Hero buttons */
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .button {
+            display: inline-block;
+
+            padding: 14px 25px;
+
+            border-radius: 30px;
+            text-decoration: none;
+
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .button-primary {
+            background-color: var(--light-green);
+            color: var(--green);
+        }
+
+        .button-secondary {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Small labels */
+
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .hero-tags span {
+            background: rgba(255,255,255,0.12);
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           4. GENERAL SECTIONS
+        ========================= */
+
+        section {
+            padding: 85px 0;
+        }
+
+        .section-label {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 5vw, 48px);
+            margin: 12px 0;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            color: var(--gray);
+            max-width: 600px;
+        }
+
+
+        /* =========================
+           5. ABOUT SECTION
+        ========================= */
+
+        .about-grid {
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .about-card {
+            background-color: var(--white);
+
+            padding: 30px;
+            border-radius: 25px;
+
+            border: 1px solid #e0e8dc;
+        }
+
+        .about-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .about-card p {
+            color: var(--gray);
+        }
+
+        .about-card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .about-card.highlight {
+            background-color: var(--green);
+            color: white;
+        }
+
+        .about-card.highlight p {
+            color: #cfe3d6;
+        }
+
+        .about-card.lime {
+            background-color: var(--light-green);
+        }
+
+
+        /* =========================
+           6. EDUCATIONAL PROGRAMS
+        ========================= */
+
+        .programs-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .program-card {
+            min-height: 280px;
+
+            padding: 30px;
+            border-radius: 25px;
+
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+
+            transition: 0.3s;
+        }
+
+        .program-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .program-card h3 {
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .program-card p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.85);
+        }
+
+        .program-one {
+            background: linear-gradient(135deg, #2f9e63, #0b2e20);
+        }
+
+        .program-two {
+            background: linear-gradient(135deg, #b9852f, #3a2a10);
+        }
+
+        .program-three {
+            background: linear-gradient(135deg, #2a7f93, #0b2e30);
+        }
+
+
+        /* =========================
+           7. ADMISSION SECTION
+        ========================= */
+
+        .admission-box {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+
+            padding: 45px;
+
+            background-color: white;
+            border: 1px solid #e0e8dc;
+
+            border-radius: 30px;
+        }
+
+        .admission-box p {
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+
+        /* Admission steps */
+
+        .steps {
+            list-style: none;
+        }
+
+        .steps li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            padding: 15px;
+            margin-bottom: 12px;
+
+            background-color: var(--background);
+            border-radius: 15px;
+        }
+
+        .step-number {
+            min-width: 40px;
+            height: 40px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background-color: var(--green);
+            color: var(--light-green);
+
+            border-radius: 12px;
+            font-weight: 800;
+        }
+
+
+        /* =========================
+           8. NEWS SECTION
+        ========================= */
+
+        .news-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+
+            margin-top: 35px;
+        }
+
+        .news-card {
+            background-color: white;
+
+            border: 1px solid #e0e8dc;
+            border-radius: 25px;
+
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .news-image {
+            height: 150px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 55px;
+            background: linear-gradient(135deg, #d9efc9, #9fd5b0);
+        }
+
+        .news-content {
+            padding: 25px;
+        }
+
+        .news-content small {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .news-content h3 {
+            margin: 10px 0;
+        }
+
+        .news-content p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           9. CONTACT SECTION
+        ========================= */
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+
+            margin-top: 35px;
+        }
+
+        .contact-card {
+            background-color: white;
+
+            padding: 30px;
+            border-radius: 25px;
+
+            border: 1px solid #e0e8dc;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 20px;
+        }
+
+        .contact-card p {
+            margin-bottom: 12px;
+        }
+
+        .contact-card strong {
+            color: var(--accent);
+        }
+
+        .contact-dark {
+            background-color: var(--green);
+            color: white;
+        }
+
+        .contact-dark p {
+            color: #cfe3d6;
+        }
+
+
+        /* =========================
+           10. FOOTER
+        ========================= */
+
+        footer {
+            background-color: #071a12;
+            color: #9fb8a8;
+
+            padding: 30px 0;
+            text-align: center;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================
+           11. DARK MODE
+        ========================= */
+
+        body.dark-mode {
+            --background: #08110c;
+            --white: #111d16;
+            --text: #e8f0e5;
+            --gray: #9fb0a5;
+
+            background-color: var(--background);
+            color: var(--text);
+        }
+
+        body.dark-mode .about-card:not(.highlight):not(.lime),
+        body.dark-mode .admission-box,
+        body.dark-mode .news-card,
+        body.dark-mode .contact-card:not(.contact-dark) {
+            background-color: #111d16;
+            border-color: #1f2f25;
+        }
+
+        body.dark-mode .steps li {
+            background-color: #1a2a20;
+        }
+
+
+        /* =========================
+           12. MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            .nav-links {
+                display: none;
+
+                position: absolute;
+                top: 70px;
+                left: 0;
+
+                width: 100%;
+
+                background-color: var(--green);
+
+                flex-direction: column;
+                align-items: center;
+
+                padding: 25px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            .about-grid,
+            .programs-grid,
+            .news-grid,
+            .contact-grid,
+            .admission-box {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 550px;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .admission-box {
+                padding: 25px;
+            }
+        }
+
+    </style>
+
 </head>
+
+
 <body>
-<div class="navw"><div class="nav" id="nav">
-<a class="logo" href="#acasa"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c6f36b"/><path d="M32 10 46 33h-8l10 15H16l10-15h-8z" fill="#0b2e20"/><rect x="29" y="48" width="6" height="9" fill="#0b2e20"/></svg><span>Colegiul Tehnic Forestier<small>Piatra Neamț</small></span></a>
-<div class="links"><a href="#despre">Despre</a><a href="#domenii">Domenii</a><a href="#admitere">Admitere</a><a href="#noutati">Noutăți</a><a href="#contact">Contact</a></div>
-<button class="tg" id="tg" aria-label="Schimbă tema">🌙</button><a class="pill" href="#admitere">Admitere</a><button class="mb" id="mb" aria-label="Meniu">☰</button></div></div>
-<div class="menu" id="menu"><a href="#despre">Despre</a><a href="#domenii">Domenii</a><a href="#admitere">Admitere</a><a href="#noutati">Noutăți</a><a href="#contact">Contact</a></div><div class="prog" id="prog"></div>
 
-<header class="hero" id="acasa"><div class="rays"></div><div class="glow"></div><canvas id="fx"></canvas>
-<svg class="topo" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c6f36b" stroke-width="1.5" aria-hidden="true"><path d="M-50 560C150 480 300 640 520 560S900 440 1250 540"/><path d="M-50 500C150 420 300 580 520 500S900 380 1250 480"/><path d="M-50 440C150 360 300 520 520 440S900 320 1250 420"/><path d="M-50 380C150 300 300 460 520 380S900 260 1250 360"/><path d="M-50 320C150 240 300 400 520 320S900 200 1250 300"/><path d="M-50 260C150 180 300 340 520 260S900 140 1250 240"/></svg>
-<svg class="pl" data-s=".34" viewBox="0 0 1200 230" preserveAspectRatio="none" style="height:230px;opacity:.55" aria-hidden="true"><path fill="#0f4a33" d="M0 230V120L120 60 240 130 380 40 520 140 660 70 800 150 960 50 1100 120 1200 80V230Z"/></svg><svg class="pl" data-s=".18" style="height:150px;opacity:.75" aria-hidden="true"><defs><pattern id="q" x="25" width="110" height="150" patternUnits="userSpaceOnUse" fill="#0b4030"><path d="M55 8 85 70 70 70 96 124 14 124 40 70 25 70Z"/><rect x="50" y="124" width="10" height="26"/></pattern></defs><rect width="100%" height="150" fill="url(#q)"/></svg><svg class="pl" data-s=".07" style="height:110px;opacity:.95" aria-hidden="true"><defs><pattern id="p" width="80" height="110" patternUnits="userSpaceOnUse" fill="#031109"><path d="M40 10 60 52 50 52 68 88 12 88 30 52 20 52Z"/><rect x="36" y="88" width="8" height="22"/></pattern></defs><rect width="100%" height="110" fill="url(#p)"/></svg>
-<div class="w"><span class="tag"><i></i>Învățământ liceal tehnologic · Piatra Neamț</span>
-<h1><span class="wd"><span style="--i:0">Pădurea</span></span> <span class="wd"><span style="--i:1">e</span></span> <span class="wd"><em style="--i:2">clasa</em></span> <span class="wd"><span style="--i:3">noastră.</span></span></h1>
-<p class="l">Pregătim tineri pentru meserii ale pădurii, ale lemnului și ale mediului, la clasă, în atelier și pe teren.</p>
-<div class="btns"><a class="btn a" href="#admitere">Vreau la CTF</a><a class="btn g" href="#domenii">Vezi domeniile</a></div>
-<div class="chips"><span>🌲 Silvicultură</span><span>🪵 Prelucrarea lemnului</span><span>🍃 Protecția mediului</span></div></div>
-</header>
 
-<div class="mqw" aria-hidden="true"><div class="mq"><div><span>SILVICULTURĂ ✦ PRELUCRAREA LEMNULUI ✦ PROTECȚIA MEDIULUI ✦ PRACTICĂ PE TEREN ✦ SILVICULTURĂ ✦ PRELUCRAREA LEMNULUI ✦ PROTECȚIA MEDIULUI ✦ PRACTICĂ PE TEREN ✦ </span><span>SILVICULTURĂ ✦ PRELUCRAREA LEMNULUI ✦ PROTECȚIA MEDIULUI ✦ PRACTICĂ PE TEREN ✦ SILVICULTURĂ ✦ PRELUCRAREA LEMNULUI ✦ PROTECȚIA MEDIULUI ✦ PRACTICĂ PE TEREN ✦ </span></div></div></div>
-<section id="despre"><div class="w">
-<span class="ey rv">Despre noi</span>
-<h2 class="rv">O școală înrădăcinată în natură și meserie.</h2>
-<div class="bento">
-<div class="bx b1 rv"><div><span class="big">🏫</span><h3>Un colegiu oficial, cu spirit modern.</h3><p>Colegiul Tehnic Forestier din Piatra Neamț îmbină rigoarea unei școli tehnice cu o abordare deschisă, orientată spre practică și spre viitorul elevilor.</p></div><p style="margin-top:24px"><span class="ph">Istoric, an înființare, misiune – de completat</span></p></div>
-<div class="bx b2 rv"><span class="big">🌲</span><h3>Practică pe teren</h3><p>Elevii învață direct din mediul profesional: în pădure, în ateliere și alături de parteneri locali.</p></div>
-<div class="bx b3 rv"><span class="big">🎓</span><h3>Calificare</h3><p>Certificare profesională la nivel liceal.</p></div>
-<div class="bx rv"><span class="big">🌍</span><h3>Mediu</h3><p>Educație ecologică de zi cu zi.</p></div>
-</div></div></section>
+    <!-- =========================
+         NAVIGATION BAR
+    ========================= -->
 
-<section id="domenii" style="padding-top:20px"><div class="w">
-<span class="ey rv">Oferta educațională</span><h2 class="rv">Domenii de pregătire</h2>
-<div class="dom">
-<div class="dc rv"><b>01</b><h3>Silvicultură</h3><p>Gospodărirea pădurilor, regenerare, protecția fondului forestier și lucrări pe teren.</p></div>
-<div class="dc rv"><b>02</b><h3>Prelucrarea lemnului</h3><p>Tehnologii de prelucrare, producție și ateliere practice.</p></div>
-<div class="dc rv"><b>03</b><h3>Protecția mediului</h3><p>Conservarea resurselor naturale și educație ecologică.</p></div>
-</div>
-<p class="rv" style="margin-top:18px"><span class="ph">De actualizat conform planului de școlarizare (calificări, număr de clase, învățământ dual)</span></p>
-</div></section>
+    <nav class="navbar">
 
-<section id="admitere" style="padding-top:20px"><div class="w"><div class="panel rv">
-<div><span class="ey">Pentru clasa a VIII-a</span><h2>Admitere</h2><p class="lead">Pașii generali ai înscrierii la liceu. Calendarul și locurile le publică anual Inspectoratul Școlar.</p><p><span class="ph">Locuri, calendar, acte necesare – de completat</span></p><a class="btn a" style="display:inline-block;background:var(--deep);color:var(--lime)" href="#contact">Contactează secretariatul</a></div>
-<ol class="steps"><li><span>1</span><div><b>Descoperă școala</b><br>Vino la porțile deschise și la Ziua Națională a Meseriilor.</div></li><li><span>2</span><div><b>Alege specializarea</b><br>Cea potrivită intereselor tale.</div></li><li><span>3</span><div><b>Depune dosarul</b><br>În perioada de înscriere.</div></li><li><span>4</span><div><b>Urmărește repartizarea</b><br>Rezultatele se afișează oficial.</div></li></ol>
-</div></div></section>
+        <a href="#home" class="logo">
 
-<section id="noutati" style="padding-top:20px"><div class="w">
-<span class="ey rv">Ce se întâmplă la noi</span><h2 class="rv">Noutăți</h2>
-<div class="news">
-<div class="nc rv"><div class="i">🌱</div><div class="t"><time>Data</time><h3>Plantări de puieți</h3><p>Aici apare un scurt rezumat al activității.</p></div></div>
-<div class="nc rv"><div class="i">🏆</div><div class="t"><time>Data</time><h3>Concursuri și proiecte</h3><p>Rezultatele elevilor și realizările școlii.</p></div></div>
-<div class="nc rv"><div class="i">📢</div><div class="t"><time>Data</time><h3>Anunțuri oficiale</h3><p>Orare, comunicate și informări pentru părinți.</p></div></div>
-</div></div></section>
+            <div class="logo-icon">🌲</div>
 
-<section id="contact" style="padding-top:20px"><div class="w">
-<span class="ey rv">Contact</span><h2 class="rv">Ne găsești în Piatra Neamț.</h2>
-<div class="ct">
-<div class="bx rv"><dl><dt>Adresă</dt><dd>Str. Ștefan cel Mare, <span class="ph">nr. – de verificat</span>, Piatra Neamț, jud. Neamț</dd><dt>Telefon</dt><dd><span class="ph">de completat</span></dd><dt>E-mail</dt><dd><span class="ph">de completat</span></dd><dt>Program</dt><dd><span class="ph">de completat</span></dd></dl></div>
-<div class="bx dark rv"><h3>Conducere și secretariat</h3><p><span class="ph" style="color:var(--ink)">Nume și date de contact – de completat</span></p></div>
-</div></div></section>
+            <div>
+                Colegiul Tehnic Forestier
+                <small>Piatra Neamț</small>
+            </div>
 
-<footer><div class="w"><span>© 2026 Colegiul Tehnic Forestier Piatra Neamț</span><span>Unitate de învățământ preuniversitar</span></div></footer>
-<script>
-document.documentElement.classList.add('js');
-try{
-var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-var n=document.getElementById('nav');
-addEventListener('scroll',function(){n.classList.toggle('s',scrollY>40)},{passive:true});
-var L=[].slice.call(document.querySelectorAll('.pl')),pg=document.getElementById('prog'),hr=document.getElementById('acasa');
-function sc(){var y=scrollY,m=document.documentElement.scrollHeight-innerHeight;pg.style.width=(m>0?y/m*100:0)+'%';if(y<innerHeight*1.3)L.forEach(function(l){l.style.transform='translateY('+(y*l.dataset.s)+'px)'})}
-addEventListener('scroll',sc,{passive:true});sc();
-hr.addEventListener('pointermove',function(e){var r=hr.getBoundingClientRect();hr.style.setProperty('--hx',(e.clientX-r.left)+'px');hr.style.setProperty('--hy',(e.clientY-r.top)+'px')});
-document.querySelectorAll('.bx').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')})});
-document.querySelectorAll('.dc').forEach(function(d){d.addEventListener('pointermove',function(e){var r=d.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;d.style.transform='perspective(800px) rotateX('+(-py*8)+'deg) rotateY('+(px*10)+'deg) translateY(-5px)'});d.addEventListener('pointerleave',function(){d.style.transform=''})});
-var tg=document.getElementById('tg'),dk=matchMedia('(prefers-color-scheme:dark)').matches;tg.textContent=dk?'☀️':'🌙';
-tg.onclick=function(){dk=!dk;document.documentElement.setAttribute('data-theme',dk?'dark':'light');tg.textContent=dk?'☀️':'🌙'};
-var mb=document.getElementById('mb'),mn=document.getElementById('menu');
-mb.onclick=function(){mn.classList.toggle('o');mb.textContent=mn.classList.contains('o')?'✕':'☰'};
-mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){mn.classList.remove('o');mb.textContent='☰'}});
-var c=document.getElementById('fx'),x=c.getContext('2d'),P=[],W,H;
-function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){for(var i=0;i<48;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*2+.7,s:Math.random()*.0004+.00012,p:Math.random()*6.28});
-(function f(t){x.clearRect(0,0,W,H);P.forEach(function(q){q.y-=q.s;q.x+=Math.sin(t/1800+q.p)*.0003;if(q.y<0)q.y=1;x.beginPath();x.arc(q.x*W,q.y*H,q.r,0,6.28);x.fillStyle='rgba(198,243,107,'+(.35+.35*Math.sin(t/600+q.p))+')';x.shadowColor='#c6f36b';x.shadowBlur=12;x.fill()});requestAnimationFrame(f)})(0)}
-}catch(e){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})}
-</script>
+        </a>
+
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="#about">Despre</a>
+            <a href="#programs">Domenii</a>
+            <a href="#admission">Admitere</a>
+            <a href="#news">Noutăți</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <div class="nav-buttons">
+
+            <button class="theme-button" id="themeButton">
+                🌙
+            </button>
+
+            <button class="menu-button" id="menuButton">
+                ☰
+            </button>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
+
+    <header class="hero" id="home">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    🌿 Învățământ liceal tehnologic · Piatra Neamț
+                </div>
+
+                <h1>
+                    Pădurea e
+                    <span>clasa noastră.</span>
+                </h1>
+
+                <p>
+                    Pregătim tineri pentru meserii ale pădurii,
+                    ale lemnului și ale mediului, la clasă,
+                    în atelier și pe teren.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#admission" class="button button-primary">
+                        Vreau la CTF
+                    </a>
+
+                    <a href="#programs" class="button button-secondary">
+                        Vezi domeniile
+                    </a>
+
+                </div>
+
+
+                <div class="hero-tags">
+
+                    <span>🌲 Silvicultură</span>
+                    <span>🪵 Prelucrarea lemnului</span>
+                    <span>🍃 Protecția mediului</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================= -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <span class="section-label">
+                Despre noi
+            </span>
+
+            <h2 class="section-title">
+                O școală înrădăcinată în natură și meserie.
+            </h2>
+
+            <p class="section-description">
+                Descoperă colegiul nostru și oportunitățile
+                pe care le oferim elevilor.
+            </p>
+
+
+            <div class="about-grid">
+
+
+                <div class="about-card">
+
+                    <div class="icon">🏫</div>
+
+                    <h3>Un colegiu modern</h3>
+
+                    <p>
+                        Colegiul Tehnic Forestier din Piatra Neamț
+                        îmbină educația tehnică și pregătirea
+                        practică pentru viitor.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card highlight">
+
+                    <div class="icon">🌲</div>
+
+                    <h3>Practică pe teren</h3>
+
+                    <p>
+                        Elevii învață prin activități practice,
+                        în pădure, în ateliere și în alte
+                        medii profesionale.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card lime">
+
+                    <div class="icon">🎓</div>
+
+                    <h3>Calificare profesională</h3>
+
+                    <p>
+                        Elevii își dezvoltă cunoștințele
+                        și competențele necesare unei cariere.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="icon">🌍</div>
+
+                    <h3>Protejăm mediul</h3>
+
+                    <p>
+                        Încurajăm responsabilitatea față
+                        de natură și folosirea sustenabilă
+                        a resurselor.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         EDUCATIONAL PROGRAMS
+    ========================= -->
+
+    <section id="programs">
+
+        <div class="container">
+
+            <span class="section-label">
+                Oferta educațională
+            </span>
+
+            <h2 class="section-title">
+                Domenii de pregătire
+            </h2>
+
+
+            <div class="programs-grid">
+
+
+                <div class="program-card program-one">
+
+                    <h3>🌲 Silvicultură</h3>
+
+                    <p>
+                        Gospodărirea pădurilor, regenerare,
+                        protecția fondului forestier
+                        și activități pe teren.
+                    </p>
+
+                </div>
+
+
+                <div class="program-card program-two">
+
+                    <h3>🪵 Prelucrarea lemnului</h3>
+
+                    <p>
+                        Tehnologii de prelucrare,
+                        producție și activități practice
+                        în ateliere.
+                    </p>
+
+                </div>
+
+
+                <div class="program-card program-three">
+
+                    <h3>🍃 Protecția mediului</h3>
+
+                    <p>
+                        Conservarea resurselor naturale
+                        și dezvoltarea comportamentului
+                        ecologic.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         ADMISSION SECTION
+    ========================= -->
+
+    <section id="admission">
+
+        <div class="container">
+
+            <div class="admission-box">
+
+
+                <div>
+
+                    <span class="section-label">
+                        Pentru clasa a VIII-a
+                    </span>
+
+                    <h2 class="section-title">
+                        Admitere
+                    </h2>
+
+                    <p>
+                        Vrei să devii elev al Colegiului
+                        Tehnic Forestier?
+
+                        Descoperă pașii generali ai înscrierii
+                        la liceu.
+                    </p>
+
+                    <a href="#contact" class="button button-primary"
+                       style="background-color: #0b2e20; color: #c6f36b;">
+
+                        Contactează secretariatul
+
+                    </a>
+
+                </div>
+
+
+
+                <div>
+
+                    <ul class="steps">
+
+                        <li>
+
+                            <span class="step-number">1</span>
+
+                            <div>
+                                <strong>Descoperă școala</strong>
+                                <p>Participă la activitățile organizate de colegiu.</p>
+                            </div>
+
+                        </li>
+
+
+                        <li>
+
+                            <span class="step-number">2</span>
+
+                            <div>
+                                <strong>Alege specializarea</strong>
+                                <p>Descoperă domeniul care te interesează.</p>
+                            </div>
+
+                        </li>
+
+
+                        <li>
+
+                            <span class="step-number">3</span>
+
+                            <div>
+                                <strong>Depune dosarul</strong>
+                                <p>Respectă calendarul oficial de înscriere.</p>
+                            </div>
+
+                        </li>
+
+
+                        <li>
+
+                            <span class="step-number">4</span>
+
+                            <div>
+                                <strong>Urmărește repartizarea</strong>
+                                <p>Verifică rezultatele publicate oficial.</p>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         NEWS SECTION
+    ========================= -->
+
+    <section id="news">
+
+        <div class="container">
+
+            <span class="section-label">
+                Ce se întâmplă la noi
+            </span>
+
+            <h2 class="section-title">
+                Noutăți
+            </h2>
+
+
+            <div class="news-grid">
+
+
+                <div class="news-card">
+
+                    <div class="news-image">
+                        🌱
+                    </div>
+
+                    <div class="news-content">
+
+                        <small>Data evenimentului</small>
+
+                        <h3>Plantări de puieți</h3>
+
+                        <p>
+                            Elevii participă la activități
+                            de plantare și protejare a naturii.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="news-card">
+
+                    <div class="news-image">
+                        🏆
+                    </div>
+
+                    <div class="news-content">
+
+                        <small>Data evenimentului</small>
+
+                        <h3>Concursuri și proiecte</h3>
+
+                        <p>
+                            Descoperă rezultatele elevilor
+                            și realizările colegiului.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="news-card">
+
+                    <div class="news-image">
+                        📢
+                    </div>
+
+                    <div class="news-content">
+
+                        <small>Data anunțului</small>
+
+                        <h3>Anunțuri oficiale</h3>
+
+                        <p>
+                            Aici vor apărea informații
+                            importante pentru elevi și părinți.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONTACT SECTION
+    ========================= -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <span class="section-label">
+                Contact
+            </span>
+
+            <h2 class="section-title">
+                Ne găsești în Piatra Neamț.
+            </h2>
+
+
+            <div class="contact-grid">
+
+
+                <div class="contact-card">
+
+                    <h3>Informații de contact</h3>
+
+                    <p>
+                        <strong>Adresă:</strong><br>
+                        Str. Ștefan cel Mare,
+                        numărul de verificat,
+                        Piatra Neamț, jud. Neamț
+                    </p>
+
+                    <p>
+                        <strong>Telefon:</strong><br>
+                        De completat
+                    </p>
+
+                    <p>
+                        <strong>E-mail:</strong><br>
+                        De completat
+                    </p>
+
+                    <p>
+                        <strong>Program:</strong><br>
+                        De completat
+                    </p>
+
+                </div>
+
+
+
+                <div class="contact-card contact-dark">
+
+                    <h3>Conducere și secretariat</h3>
+
+                    <p>
+                        Aici pot fi adăugate numele
+                        persoanelor din conducerea colegiului,
+                        precum și datele de contact.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Colegiul Tehnic Forestier Piatra Neamț
+            </p>
+
+            <p>
+                Unitate de învățământ preuniversitar
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+
+        // 1. MOBILE MENU
+
+        const menuButton = document.getElementById("menuButton");
+
+        const navLinks = document.getElementById("navLinks");
+
+
+        // Open or close the menu when clicking the button
+
+        menuButton.addEventListener("click", function() {
+
+            navLinks.classList.toggle("active");
+
+        });
+
+
+        // Close the menu after clicking a navigation link
+
+        const links = navLinks.querySelectorAll("a");
+
+        links.forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                navLinks.classList.remove("active");
+
+            });
+
+        });
+
+
+
+        // 2. DARK MODE
+
+        const themeButton = document.getElementById("themeButton");
+
+
+        themeButton.addEventListener("click", function() {
+
+            // Add or remove the dark-mode class
+
+            document.body.classList.toggle("dark-mode");
+
+
+            // Change the button icon
+
+            if (document.body.classList.contains("dark-mode")) {
+
+                themeButton.textContent = "☀️";
+
+            } else {
+
+                themeButton.textContent = "🌙";
+
+            }
+
+        });
+
+
+    </script>
+
+
 </body>
+
 </html>
